@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": 1795895935472,
+  "updated": 1795984154437,
   "rpc": "https://testnet.asentum.com",
-  "checked": 1250,
+  "checked": 1267,
   "names": {
     "ase1083efm5w0wje9h5652eza7566s598vhzxvy59g": "mumu",
     "ase10dswc765ds7202eryg4gtueqrr88tcngme4d5k": "xbeelzez",
@@ -27,7 +27,6 @@
     "ase13yl88djahw27yypcreg8xkz7wd0235d57up7je": "burkina",
     "ase140ze4u00dql25enm994mhg60erdzfkt9mz7t4q": "bullrunz",
     "ase14kpglg3gj3w974cwqka46g73xke65kd3sdl9c2": "xyz",
-    "ase14mq02vvht2jmu8drz397eu25n3s208g8zu3eex": "cue",
     "ase14wmdvdl52w6587g8yv382k7hqca9esxs5ucwts": "rusoriz",
     "ase15ff3dn9u268nc74jjjpxwzd3gayzy0vamgnt9n": "moe",
     "ase15ffclfp8thzle2jva5mhf9p5mrmdlfzxhvcpe8": "phase0",
@@ -189,6 +188,7 @@
     "ase1rxee9mh8vd9nc8fxzx8tu7hu3x3nhnzsdjcunn": "snakefreek",
     "ase1s2zmngz6ew5vy6vnp7dplpjxpuvvqk6t5ct8qj": "kalamuc",
     "ase1s4xuntcsgc74y78q9a4wtn48gjz3e5x4mk5ur8": "restuseif",
+    "ase1s732ty7lrfp4car239c0yuhzyykyu0ahdm6jqd": "gracej",
     "ase1s8y0turp2f3x0nqd753unrwc0lfuz936hspyrf": "wulanlight",
     "ase1satydmz8jvamwwfhp5gl35lt65m77sv8ars793": "derianar",
     "ase1sdv832ucqt5rt4d4fkeu0xgepe5fnxnd43xf57": "elmarozi",
@@ -246,6 +246,7 @@
     "ase1zezec5repm0eyaa68vuhshemctsvg9l3jnuhtg": "purify4893",
     "ase1zfch0ah64cln0e9y52x9pul8fewfd794wyxswn": "amandanukamalia",
     "ase1zgusf047jr5wmxhey34ypx7dwntjejnr80m5pa": "xeon",
-    "ase1zh7gzjpdqfma6u8kte5c2pmcscud6d295fdy5m": "asentumnewbie"
+    "ase1zh7gzjpdqfma6u8kte5c2pmcscud6d295fdy5m": "asentumnewbie",
+    "ase1zuluhhhncvns4rkkt8gxam8ahdjed8f5pwh50m": "j10da123"
   }
 }
