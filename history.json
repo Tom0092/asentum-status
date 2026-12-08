@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1796695040130,
+  "updated": 1796753915740,
   "canary": "ase1493mvlvxg8h2tsj64wdx2n58sxf2nks4l4hrcr",
   "intervalMs": 60000,
   "days": [
@@ -81,6 +81,6 @@
     {"day":"2026-12-05","runs":2,"signing":175,"total":2782},
     {"day":"2026-12-06","runs":2,"signing":199,"total":2795},
     {"day":"2026-12-07","runs":1,"signing":81,"total":1402},
-    {"day":"2026-12-08","runs":1,"signing":105,"total":1407}
+    {"day":"2026-12-08","runs":2,"signing":214,"total":2818}
   ]
 }
