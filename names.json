@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": 1797067855259,
+  "updated": 1797197335302,
   "rpc": "https://testnet.asentum.com",
-  "checked": 1437,
+  "checked": 1451,
   "names": {
     "ase1083efm5w0wje9h5652eza7566s598vhzxvy59g": "mumu",
     "ase10dswc765ds7202eryg4gtueqrr88tcngme4d5k": "xbeelzez",
@@ -169,9 +169,11 @@
     "ase1lzjaj0ae4vwc3jn7kqzauc4eqpejka2g99hs8c": "buruhcrypto",
     "ase1m60etf6fr85mp4m5p0syaccme04fy3t6mj7qae": "byzantium",
     "ase1mcj72x3f8hjsk86myrut6hhq537rpavms2et57": "wangjw",
+    "ase1mdn4gwepukjntzltgz8etwyeqt2z040umm2l2w": "kurin",
     "ase1me0htpxqcfzw8mc0q0u02uqwqkqyrlejjec0qg": "wnwnwb",
     "ase1mfqlfkz5kvw33zzausptt9d6h7xla8shj6x562": "trolio50",
     "ase1mhvv0rvptza86n995p2am3ssftut7cvhx7vq3w": "qqil",
+    "ase1ml4jyj5lc45c6aqt4urj43s2zu85nu5hvst096": "justyn",
     "ase1mlhx6nq5a9rdws8jg6ekd3clm5ctr7dg456uwh": "dafydd",
     "ase1n3rx3vf6nnsfru5adch2x6w5hwcfq6zvuam925": "ethase",
     "ase1n56k0h4xqgxcz4s87m2szycvr5tggzya327jmv": "anidrop",
