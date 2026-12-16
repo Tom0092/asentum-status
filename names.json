@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "updated": 1797342821246,
+  "updated": 1797454889152,
   "rpc": "https://testnet.asentum.com",
-  "checked": 1454,
+  "checked": 1459,
   "names": {
     "ase1083efm5w0wje9h5652eza7566s598vhzxvy59g": "mumu",
     "ase10dswc765ds7202eryg4gtueqrr88tcngme4d5k": "xbeelzez",
@@ -59,6 +59,7 @@
     "ase17u87vtxd86xz98558574glm6tk3uxzj3kax64q": "sandersalamander",
     "ase17vpz0tfg0nntt3qnpzvxs0fheyjf3r26kqhqac": "yuxinjade",
     "ase17zeh5ruzm6qkpr2aqg39tauqsp22vre7y4jtmj": "sandy",
+    "ase186s4xh5pa23xnlc4sp3a7598xys40g2velsnfh": "rustemar",
     "ase18dldh7rg3nfk3pymp3zeaevu4vy79ksrnx28g3": "emeraldzone",
     "ase18gnvaukhy5f73q7h99dy65me56p4pxcft2fhnf": "shakushimahata",
     "ase18njcpvn7tyq3m6cz6n6ttamxlp2zncxe9wwfe0": "teldesvit",
@@ -255,7 +256,6 @@
     "ase1wq8muzwm0yfe9h0j2gt2ftwdehxv503vkfs0pr": "dizell",
     "ase1wu3elhpey9ktu7f9zt2w38xls40hr2203q2dq5": "master",
     "ase1x2cx6tgt93tjq9vsgrpnppxghcln0ezf2vsdfg": "kuroumi07",
-    "ase1x63gqfas8smj3squ2sd547uxlntf8wuxksmzvt": "lordslavik",
     "ase1x7fphaly6a92u662akdyhnh39npezp3qtdd5gc": "orthon",
     "ase1x86zu26tazg5fsjvpemscq3q0csyllxy0k75fq": "cherry",
     "ase1x9geue03xqsn9uug29rg36xse33fy0fvmyqrdk": "matsamu",
