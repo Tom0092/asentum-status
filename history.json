@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1797631028464,
+  "updated": 1797656821064,
   "canary": "ase1493mvlvxg8h2tsj64wdx2n58sxf2nks4l4hrcr",
   "intervalMs": 60000,
   "days": [
@@ -40,7 +40,8 @@
     {"day":"2026-12-14","ticks":1440,"missedMin":0,"maxGapMs":82000,"blocks":36181,"blockMs":2388},
     {"day":"2026-12-15","ticks":1440,"missedMin":0,"maxGapMs":70000,"blocks":35092,"blockMs":2462.1},
     {"day":"2026-12-16","ticks":1440,"missedMin":0,"maxGapMs":76000,"blocks":32815,"blockMs":2632.9},
-    {"day":"2026-12-17","ticks":1440,"missedMin":0,"maxGapMs":72000,"blocks":33228,"blockMs":2600.2}
+    {"day":"2026-12-17","ticks":1440,"missedMin":0,"maxGapMs":72000,"blocks":33228,"blockMs":2600.2},
+    {"day":"2026-12-18","ticks":1440,"missedMin":0,"maxGapMs":74000,"blocks":32949,"blockMs":2622.3}
   ],
   "incidents": [
     {"from":1793167405086,"to":1793170391086,"gap":2986000,"fromBlock":859651,"toBlock":859661},
@@ -99,6 +100,7 @@
     {"day":"2026-12-15","runs":1,"signing":97,"total":1454},
     {"day":"2026-12-16","runs":2,"signing":217,"total":2915},
     {"day":"2026-12-17","runs":3,"signing":331,"total":4378},
-    {"day":"2026-12-18","runs":3,"signing":313,"total":4386}
+    {"day":"2026-12-18","runs":3,"signing":313,"total":4386},
+    {"day":"2026-12-19","runs":1,"signing":97,"total":1464}
   ]
 }
