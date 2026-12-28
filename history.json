@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": 1798438946434,
+  "updated": 1798496681220,
   "canary": "ase1493mvlvxg8h2tsj64wdx2n58sxf2nks4l4hrcr",
   "intervalMs": 60000,
   "days": [
@@ -73,7 +73,8 @@
     {"from":1795870489086,"to":1795870883086,"gap":394000,"fromBlock":1923133,"toBlock":1923134},
     {"from":1797710305086,"to":1797714241086,"gap":3936000,"fromBlock":2676534,"toBlock":2676538},
     {"from":1798273855086,"to":1798277993086,"gap":4138000,"fromBlock":2885398,"toBlock":2885400},
-    {"from":1798283273086,"to":1798286591086,"gap":3318000,"fromBlock":2885565,"toBlock":2885566}
+    {"from":1798283273086,"to":1798286591086,"gap":3318000,"fromBlock":2885565,"toBlock":2885566},
+    {"from":1798432235086,"to":1798441547086,"gap":9312000,"fromBlock":2936228,"toBlock":2936229}
   ],
   "signing": [
     {"day":"2026-11-11","runs":1,"signing":83,"total":1133},
@@ -122,6 +123,6 @@
     {"day":"2026-12-25","runs":3,"signing":309,"total":4464},
     {"day":"2026-12-26","runs":3,"signing":219,"total":4469},
     {"day":"2026-12-27","runs":3,"signing":278,"total":4476},
-    {"day":"2026-12-28","runs":1,"signing":90,"total":1493}
+    {"day":"2026-12-28","runs":2,"signing":152,"total":2988}
   ]
 }
